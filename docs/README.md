@@ -11,4 +11,5 @@ The index of Feudum's documentation, from what the project is to the design of t
 
 ## Design
 
+- **[Vision](vision.md)**: what Feudum is, the pillars that settle its design conflicts, and what it is not.
 - **[Design](design/README.md)**: the design of Feudum and the decisions behind it, with an index for each area of the game.
