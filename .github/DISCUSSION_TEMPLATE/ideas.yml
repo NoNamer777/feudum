@@ -1,0 +1,52 @@
+body:
+  - type: markdown
+    attributes:
+      value: >
+        Feudum is about managing medieval fantasy villages. Read
+        [Contributing](https://github.com/NoNamer777/feudum/blob/main/CONTRIBUTING.md#suggesting-an-idea) for how an
+        idea becomes a `design` issue.
+
+  - type: markdown
+    attributes:
+      value: >
+        When a topic already has a home, add to it there instead: comment on its open
+        [issue](https://github.com/NoNamer777/feudum/issues), or
+        link its design page below to propose a change to it.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you post
+      options:
+        - label: No open issue covers this topic yet.
+          required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea
+      description: What the idea is.
+    validations:
+      required: true
+
+  - type: textarea
+    id: in-play
+    attributes:
+      label: In play
+      description: How a player would meet it in play.
+    validations:
+      required: true
+
+  - type: input
+    id: area
+    attributes:
+      label: Area
+      description: Which area of the game it belongs to, if you can tell.
+
+  - type: textarea
+    id: related
+    attributes:
+      label: Related pages and issues
+      description: Links to any design pages or issues it relates to.
+      placeholder: |
+        - #42
