@@ -16,7 +16,7 @@ When a topic already has a home, add to it there instead. Comment on its [open i
 The maintainer turns an idea into a `design` issue once:
 
 - No design page or open issue covers it yet.
-- It fits Feudum: managing medieval fantasy villages.
+- It fits the [vision](docs/vision.md) of Feudum.
 - The discussion has settled what the topic covers, enough to scope it in a paragraph.
 
 The maintainer makes the final call. Either way, the discussion closes as resolved: with a link to the new issue when the idea is taken up, or with the reason when it is not.

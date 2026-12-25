@@ -1,6 +1,6 @@
 # Feudum
 
-A game in which players manage medieval fantasy villages.
+A game about living as a lord in a believable medieval world: building a village from a handful of settlers, and leaving behind a family whose story outlasts you.
 
 The name comes from *feudum*, the medieval Latin word for a fief and the root of "feudal".
 

@@ -2,7 +2,8 @@ body:
   - type: markdown
     attributes:
       value: >
-        Feudum is about managing medieval fantasy villages. Read
+        Feudum is about living as a lord in a believable medieval world, as its
+        [vision](https://github.com/NoNamer777/feudum/blob/main/docs/vision.md) describes. Read
         [Contributing](https://github.com/NoNamer777/feudum/blob/main/CONTRIBUTING.md#suggesting-an-idea) for how an
         idea becomes a `design` issue.
 
