@@ -43,11 +43,12 @@ The maintainer writes the code, so pull requests from others stay limited to the
 
 ### Checks
 
-Run these before you commit:
+Run these before you commit. Every pull request runs them too: the lints and tests on both Linux and Windows, and the formatting on Linux only.
 
 ```shell
 cargo fmt --check
 cargo clippy --all-targets -- -D warnings
+cargo test
 ```
 
 ### Libraries
