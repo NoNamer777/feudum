@@ -64,9 +64,9 @@ All figures here are **self-reported by the project**:
 
 - **Client:** 1,207 frames per second against 1,031 for the Java game at 32 chunks, and 3,289 against 2,437 at 8 chunks ([README of the fork](https://github.com/unitycoder/mc-rust#performance)). That is 17% and 35% more, on a Ryzen 7 9800X3D and an RTX 5080 at 1280x720. The slowest 1% of frames gains more: 333 against 176 at 32 chunks.
 - **Server:** at 50 bots, Paper (Java) takes 28.0 ms per tick, Horizon 26.7 ms, and unmodified Java 47.7 ms ([server benchmarks](https://github.com/horizon-rust/horizon/blob/main/docs/performance/server-benchmarks.md)). At 100 bots, only the two Rust servers hold full speed.
-- **Memory:** both Rust servers use roughly a quarter of what the Java servers do.
+- **Memory:** both Rust servers use roughly a quarter of what the Java servers do. The Java servers ran with a fixed 4 GB heap, so the benchmark says their figures show the memory they were given more than what they need.
 
-My reading is that design explains much of the gap. Paper nearly matches Horizon at 50 bots in the same language as the slower original. Horizon also generates new terrain 1.9 times as fast as Pumpkin, which is also Rust. Rust's clearest gains here are memory use and behavior under the heaviest load.
+My reading is that design explains much of the gap. Paper nearly matches Horizon at 50 bots in the same language as the slower original. Horizon also generates new terrain 1.9 times as fast as Pumpkin, which is also Rust. The clearest gain of the Rust servers here is behavior under the heaviest load.
 
 The benchmark compares two versions of a block game. It says nothing about smooth terrain or hundreds of villagers. One other fact is useful: the project says [most of its code is written by AI agents](https://github.com/horizon-rust/horizon/blob/main/docs/how-horizon-is-built.md), checked by automated comparisons with the original. Feudum has no original to compare against, so it needs its own tests.
 
