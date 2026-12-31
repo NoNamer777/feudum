@@ -5,7 +5,7 @@ excludeAgent: "cloud-agent"
 
 # Copilot code review
 
-Feudum is a game still being designed: the repository holds only docs so far, with no code. [AGENTS.md](../../AGENTS.md) and [CONTRIBUTING.md](../../CONTRIBUTING.md) set the rules for those docs, so review each pull request against them. Keep each comment to one problem, and suggest the fix.
+Feudum is a game still being designed, with a Rust engine of its own that has only just started. [AGENTS.md](../../AGENTS.md) and [CONTRIBUTING.md](../../CONTRIBUTING.md) set the rules for its docs and code, so review each pull request against them. Keep each comment to one problem, and suggest the fix.
 
 ## What to check
 
@@ -15,6 +15,7 @@ Feudum is a game still being designed: the repository holds only docs so far, wi
 - **Consistency.** Flag a rule that contradicts another design page, and a value that differs between a page's text and its tables or diagrams. The text is the source of truth.
 - **Links.** Every relative link and heading anchor resolves.
 - **Diagrams and tables.** Check them against [Diagrams and tables](../../CONTRIBUTING.md#diagrams-and-tables). Table columns line up in the source, with an alignment indicator in each separator cell. Each SVG sits at `docs/design/<area>/images/<page>-<topic>.svg` and has a `<title>`, a light background, and alt text. A sentence introduces every visual aid, which shows only what the text says.
+- **Libraries.** Flag a library's type or function used outside the module that wraps it, as [Libraries](../../CONTRIBUTING.md#libraries) describes.
 - **Prose.** US English, no em dashes, one line per paragraph or list item, and no sentence of 40 words or more.
 
 ## What to leave alone

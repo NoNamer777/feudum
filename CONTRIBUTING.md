@@ -50,6 +50,14 @@ cargo fmt --check
 cargo clippy --all-targets -- -D warnings
 ```
 
+### Libraries
+
+Each library stays inside one module of our own, so swapping it means rewriting that module and nothing else. For example, only `client/src/window.rs` uses winit.
+
+- **No library types outside the module.** Its public functions and types use our own names, or those of Rust's standard library.
+- **Wrap the job, not the calls.** A module offers what the game needs, such as opening a window, rather than a copy of each function of the library.
+- **Exceptions.** A few libraries act like basic types and may appear anywhere: anyhow for errors, glam for vectors, and serde for its derives.
+
 ## Diagrams and tables
 
 A design page may use a visual aid, such as a diagram, table, or chart, where it makes the design easier to grasp. It never has to, and prose is often enough. Add a diagram or chart only where it does at least one of these:
