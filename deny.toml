@@ -1,4 +1,4 @@
-# Settings of cargo-deny, which checks the license of every library the game uses.
+# Settings of cargo-deny, which checks the license of every library the code uses.
 
 [licenses]
 # Permissive licenses only. A library with any other license fails the check.
@@ -15,5 +15,7 @@ allow = [
 ]
 # Some of these wait for a library that a later step adds.
 unused-allowed-license = "allow"
+# Also check the libraries that only tests use.
+include-dev = true
 # Feudum's own crates have no open source license.
 private = { ignore = true }
