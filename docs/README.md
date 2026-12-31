@@ -5,6 +5,7 @@ The index of Feudum's documentation, from what the project is to the design of t
 ## Project
 
 - **[README](../README.md)**: what Feudum is and where it stands.
+- **[Roadmap](roadmap.md)**: the steps from an empty repository to the first playable version, and how its first winter is judged.
 - **[Contributing](../CONTRIBUTING.md)**: how to suggest ideas, ask questions, and fix the docs, and how design pages use diagrams and tables.
 - **[Agent instructions](../AGENTS.md)**: how coding agents design and build Feudum.
 - **[Code review instructions](../.github/instructions/code-review.instructions.md)**: what Copilot checks when it reviews a pull request.

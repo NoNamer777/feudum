@@ -26,7 +26,7 @@ You begin as a lord with a few settlers. Later versions may let you begin as a n
 
 The land is invented and modeled on medieval northwestern Europe. It is grounded, with folklore at its edges. High fantasy is a possible later direction.
 
-The world is stylized 3D with a natural look. You can dig anywhere, at any depth, and build freely from modular parts.
+The world is 3D and aims for photorealism. One set of rules, modeled closely on reality, governs its soil, water, buildings, and people everywhere, worked out in less detail where nobody is looking. Realism wins over performance, but never over compressed effort. You can dig anywhere, at any depth, and build freely from modular parts.
 
 A day lasts 40 minutes and a year 240 days, whether you play alone or with others. When every player online sleeps, the night is simulated in fast-forward.
 
@@ -59,6 +59,7 @@ The roads hold bandits and outlaws, and kingdoms go to war. War keeps its histor
 
 The game itself is for PC only, and free: a hobby project played with mouse and keyboard, in first person by default and third person as an option.
 
-1. **Prototype.** Plain shapes that test one question: is it satisfying to get five people through a winter?
-2. **First playable version.** One lord, five settlers, and one year in a small valley. It is played alone, but built as a server from the start.
-3. **Later stages.** Everything else, one part at a time, with heirs early among them.
+It grows in small steps, each one playable, in the order the [roadmap](roadmap.md) sets.
+
+1. **First playable version.** One lord, five settlers, and one year in a small valley, from early spring through winter. It is played alone, but built as a server from the start. It answers one question: is it satisfying to get five people through a winter?
+2. **Later stages.** Everything else, one part at a time, with heirs early among them.
