@@ -14,3 +14,7 @@ The [docs](docs/README.md) index all of Feudum's documentation, including its de
 ## Contributing
 
 [CONTRIBUTING.md](CONTRIBUTING.md) explains how to suggest ideas, ask questions, and fix the docs.
+
+## License
+
+Feudum is not open source for now: all rights are reserved, as [LICENSE](LICENSE) explains. To ask for permission, post in [Q&A](https://github.com/NoNamer777/feudum/discussions/categories/q-a).
