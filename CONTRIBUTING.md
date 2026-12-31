@@ -57,6 +57,7 @@ Each library stays inside one module of our own, so swapping it means rewriting 
 
 - **No library types outside the module.** Its public functions and types use our own names, or those of Rust's standard library.
 - **Wrap the job, not the calls.** A module offers what the game needs, such as opening a window, rather than a copy of each function of the library.
+- **Permissive licenses only.** [deny.toml](deny.toml) lists the allowed licenses, and every pull request checks each library against it, including those a library brings along. The maintainer decides on any other license before the library is added.
 - **Exceptions.** A few libraries act like basic types and may appear anywhere: anyhow for errors, glam for vectors, and serde for its derives.
 
 ## Diagrams and tables
