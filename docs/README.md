@@ -12,4 +12,6 @@ The index of Feudum's documentation, from what the project is to the design of t
 ## Design
 
 - **[Vision](vision.md)**: what Feudum is, the pillars that settle its design conflicts, and what it is not.
+- **[Decision: a custom engine in Rust](adr/0001-custom-engine-in-rust.md)**: why Feudum builds its own engine.
+- **[Engine comparison](research/engine-comparison.md)**: the engines, frameworks, and custom options weighed for that decision.
 - **[Design](design/README.md)**: the design of Feudum and the decisions behind it, with an index for each area of the game.
