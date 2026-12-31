@@ -1,6 +1,6 @@
 # Contributing
 
-Feudum is still being designed and holds no code yet. Ideas start in [Discussions](https://github.com/NoNamer777/feudum/discussions), where they can be talked through before the maintainer, [@NoNamer777](https://github.com/NoNamer777), turns them into `design` issues and designs each page from one.
+Feudum is still being designed, and its code has only just started. Ideas start in [Discussions](https://github.com/NoNamer777/feudum/discussions), where they can be talked through before the maintainer, [@NoNamer777](https://github.com/NoNamer777), turns them into `design` issues and designs each page from one.
 
 ## Suggesting an idea
 
@@ -36,6 +36,19 @@ Pull requests are welcome for small fixes to the docs, such as a typo or a broke
 - [Sign your commits](https://docs.github.com/en/authentication/managing-commit-signature-verification/signing-commits): the default branch rejects unsigned ones. If you can't sign, report the fix in Q&A.
 - Title the pull request as a [Conventional Commit](https://www.conventionalcommits.org/en/v1.0.0/) subject, such as `docs: fix broken link in the docs index`.
 - Say in a sentence why the change is needed.
+
+## Code
+
+The maintainer writes the code, so pull requests from others stay limited to the docs for now. [README.md](README.md#running-the-game) says how to run the game.
+
+### Checks
+
+Run these before you commit:
+
+```shell
+cargo fmt --check
+cargo clippy --all-targets -- -D warnings
+```
 
 ## Diagrams and tables
 
