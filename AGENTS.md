@@ -6,6 +6,12 @@ Read [README.md](README.md) first: it says what Feudum is and where its docs liv
 
 [docs/README.md](docs/README.md) indexes the documents of the project, and [docs/design/README.md](docs/design/README.md) indexes the design by area. Each index lists its documents as a link with a one-line summary each. The pull request that adds, renames, or removes a document updates its index to match.
 
+## Code
+
+Before you write or review code, read [Code](CONTRIBUTING.md#code) in CONTRIBUTING.md: it holds the checks to run and the rule that keeps each library inside one module.
+
+The maintainer is learning Rust and graphics programming through this project. Explain a new concept before you use it, and keep each pull request to at most one.
+
 ## Design pages
 
 The areas of the design are open: the user settles each one, and its name, when its first topic is filed or designed. A design page lives at `docs/design/<area>/<topic>.md`, where `<area>` is the name in its `area: <area>` label, such as `docs/design/world/biomes.md` for `area: world`. The design index links the index of each area, at `docs/design/<area>/README.md`, which lists the area's pages in alphabetical order. The first page of an area adds its index and its line in the design index, which says "No areas yet." while it has none.

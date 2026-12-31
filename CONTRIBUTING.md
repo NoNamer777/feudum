@@ -1,6 +1,6 @@
 # Contributing
 
-Feudum is still being designed and holds no code yet. Ideas start in [Discussions](https://github.com/NoNamer777/feudum/discussions), where they can be talked through before the maintainer, [@NoNamer777](https://github.com/NoNamer777), turns them into `design` issues and designs each page from one.
+Feudum is still being designed, and its code has only just started. Ideas start in [Discussions](https://github.com/NoNamer777/feudum/discussions), where they can be talked through before the maintainer, [@NoNamer777](https://github.com/NoNamer777), turns them into `design` issues and designs each page from one.
 
 ## Suggesting an idea
 
@@ -36,6 +36,27 @@ Pull requests are welcome for small fixes to the docs, such as a typo or a broke
 - [Sign your commits](https://docs.github.com/en/authentication/managing-commit-signature-verification/signing-commits): the default branch rejects unsigned ones. If you can't sign, report the fix in Q&A.
 - Title the pull request as a [Conventional Commit](https://www.conventionalcommits.org/en/v1.0.0/) subject, such as `docs: fix broken link in the docs index`.
 - Say in a sentence why the change is needed.
+
+## Code
+
+The maintainer writes the code, so pull requests from others stay limited to the docs for now. [README.md](README.md#running-the-game) says how to run the game.
+
+### Checks
+
+Run these before you commit:
+
+```shell
+cargo fmt --check
+cargo clippy --all-targets -- -D warnings
+```
+
+### Libraries
+
+Each library stays inside one module of our own, so swapping it means rewriting that module and nothing else. For example, only `client/src/window.rs` uses winit.
+
+- **No library types outside the module.** Its public functions and types use our own names, or those of Rust's standard library.
+- **Wrap the job, not the calls.** A module offers what the game needs, such as opening a window, rather than a copy of each function of the library.
+- **Exceptions.** A few libraries act like basic types and may appear anywhere: anyhow for errors, glam for vectors, and serde for its derives.
 
 ## Diagrams and tables
 

@@ -1,0 +1,12 @@
+[package]
+name = "client"
+version = "0.1.0"
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+anyhow = "1.0.105"
+winit = "0.30.13"
+
+[lints]
+workspace = true
