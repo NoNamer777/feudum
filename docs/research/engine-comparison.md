@@ -3,7 +3,7 @@
 What to build Feudum on, compared against the [vision](../vision.md). Researched on December 31, 2026; versions and prices are from that day.
 
 > [!NOTE]
-> The decision went another way: Feudum builds [a custom engine in Rust](../adr/0001-custom-engine-in-rust.md). This page keeps the research as it stood before that decision.
+> The decision went another way: Feudum builds [a custom engine in Rust](../adr/0001-custom-engine-in-rust.md). This page keeps the research as it stood before that decision. It also predates the vision's move to photorealism, so its ratings assume a stylized look.
 
 ## Conclusion
 
